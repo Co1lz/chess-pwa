@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Chess PWA — UI Pack Adapter: 02 Dark Fantasy RPG
+   Gilded obsidian chrome with warm parchment/walnut high-contrast chessboard.
+   ========================================================================== */
+
+:root {
+  --bg-pure: var(--ui-bg);
+  --bg-surface: #14100d;
+  --bg-elevated: #211914;
+  --bg-hover: #2d221a;
+
+  --border-subtle: rgba(216, 166, 72, 0.28);
+  --border-strong: rgba(216, 166, 72, 0.62);
+
+  --text-primary: var(--ui-text);
+  --text-secondary: var(--ui-text-muted);
+  --text-muted: var(--ui-text-dim);
+
+  --accent-blue: var(--ui-primary);
+  --accent-blue-soft: rgba(216, 166, 72, 0.2);
+  --accent-blue-border: rgba(216, 166, 72, 0.72);
+
+  --accent-red: var(--ui-danger);
+  --accent-red-soft: rgba(200, 40, 56, 0.22);
+  --accent-red-border: rgba(200, 40, 56, 0.7);
+
+  /* High-contrast antique walnut & parchment board */
+  --sq-light: #e2cfa8;
+  --sq-dark: #5c3d28;
+  --sq-coord-on-light: #4a301e;
+  --sq-coord-on-dark: #e2cfa8;
+
+  --sq-selected: rgba(216, 166, 72, 0.58);
+  --sq-last-move: rgba(200, 40, 56, 0.34);
+  --sq-last-move-border: rgba(240, 201, 110, 0.68);
+
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 6px;
+
+  --font-sans: var(--ui-font-body);
+  --font-mono: var(--ui-font-mono);
+}
+
+.top-bar {
+  background: linear-gradient(180deg, #281d16 0%, #140f0c 100%);
+  border-bottom: 2px solid #8a6930;
+  box-shadow: inset 0 -1px 0 rgba(240, 201, 110, 0.25), 0 8px 24px rgba(0, 0, 0, 0.65);
+}
+
+.brand-text,
+.panel-header,
+.modal-header,
+.game-over-title {
+  font-family: var(--ui-font-display);
+  letter-spacing: 0.05em;
+  color: var(--ui-accent);
+}
+
+.status-banner,
+.player-bar,
+.panel-card,
+.game-over-card,
+.modal-sheet,
+.promotion-sheet,
+.stats-pill {
+  background: linear-gradient(180deg, #231a14 0%, #130e0b 100%);
+  border: 2px solid #8a6930;
+  border-radius: 5px;
+  box-shadow:
+    inset 0 0 0 1px rgba(240, 201, 110, 0.26),
+    0 12px 28px rgba(0, 0, 0, 0.62);
+}
+
+.board-frame {
+  background: #17110d;
+  border: 3px solid #9c7634;
+  border-radius: 6px;
+  box-shadow:
+    inset 0 0 0 1px rgba(246, 217, 140, 0.35),
+    0 18px 42px rgba(0, 0, 0, 0.78);
+}
+
+.clock-box {
+  background: #0b0806;
+  border: 1px solid #8a6930;
+  border-radius: 4px;
+  color: var(--ui-text);
+  font-family: var(--ui-font-mono);
+}
+
+.primary-btn {
+  background: linear-gradient(180deg, #e7bc61 0%, #b5802b 100%);
+  border: 1px solid #f6d98c;
+  color: #1a1004;
+  font-family: var(--ui-font-display);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.primary-btn:hover {
+  background: linear-gradient(180deg, #f6d27a 0%, #c99238 100%);
+}
+
+.secondary-btn,
+.action-btn,
+.icon-btn,
+.small-icon-btn,
+.seg-btn,
+.promo-option {
+  background: linear-gradient(180deg, #32251c 0%, #1a130e 100%);
+  border: 1px solid #8a6930;
+  color: var(--ui-text);
+  border-radius: 4px;
+}
+
+.seg-btn.active {
+  background: linear-gradient(180deg, #e7bc61 0%, #b5802b 100%);
+  color: #1a1004;
+  border-color: #f6d98c;
+}
+
+.mode-badge,
+.status-pill,
+.move-count-badge,
+.material-badge,
+.game-over-badge {
+  border: 1px solid #9c7634;
+  background: rgba(216, 166, 72, 0.16);
+  color: var(--ui-accent);
+  border-radius: 3px;
+}
+
+.move-row:hover {
+  background: rgba(216, 166, 72, 0.12);
+}
