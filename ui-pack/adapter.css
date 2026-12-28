@@ -1,51 +1,63 @@
 /* ==========================================================================
-   Chess PWA — UI Pack Adapter: 02 Dark Fantasy RPG
-   Gilded obsidian chrome with warm parchment/walnut high-contrast chessboard.
+   Chess PWA — Custom UI Adapter: Nordic Marble Grandmaster (Light Theme)
+   Alabaster marble surfaces, charcoal ink, tournament forest green & brass.
    ========================================================================== */
 
 :root {
-  --bg-pure: var(--ui-bg);
-  --bg-surface: #14100d;
-  --bg-elevated: #211914;
-  --bg-hover: #2d221a;
+  --bg-pure: #f4f1ea;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efeae0;
+  --bg-hover: #e5dfd2;
 
-  --border-subtle: rgba(216, 166, 72, 0.28);
-  --border-strong: rgba(216, 166, 72, 0.62);
+  --border-subtle: rgba(30, 36, 43, 0.14);
+  --border-strong: rgba(30, 36, 43, 0.28);
 
-  --text-primary: var(--ui-text);
-  --text-secondary: var(--ui-text-muted);
-  --text-muted: var(--ui-text-dim);
+  --text-primary: #1e242b;
+  --text-secondary: #52606d;
+  --text-muted: #7b8794;
 
-  --accent-blue: var(--ui-primary);
-  --accent-blue-soft: rgba(216, 166, 72, 0.2);
-  --accent-blue-border: rgba(216, 166, 72, 0.72);
+  --accent-blue: #1f6f54;
+  --accent-blue-soft: rgba(31, 111, 84, 0.14);
+  --accent-blue-border: rgba(31, 111, 84, 0.48);
 
-  --accent-red: var(--ui-danger);
-  --accent-red-soft: rgba(200, 40, 56, 0.22);
-  --accent-red-border: rgba(200, 40, 56, 0.7);
+  --accent-red: #c92a2a;
+  --accent-red-soft: rgba(201, 42, 42, 0.12);
+  --accent-red-border: rgba(201, 42, 42, 0.48);
 
-  /* High-contrast antique walnut & parchment board */
-  --sq-light: #e2cfa8;
-  --sq-dark: #5c3d28;
-  --sq-coord-on-light: #4a301e;
-  --sq-coord-on-dark: #e2cfa8;
+  /* Classic Grandmaster Tournament Squares */
+  --sq-light: #efe6d4;
+  --sq-dark: #5d7b6b;
+  --sq-coord-on-light: #354c40;
+  --sq-coord-on-dark: #f4efe3;
 
-  --sq-selected: rgba(216, 166, 72, 0.58);
-  --sq-last-move: rgba(200, 40, 56, 0.34);
-  --sq-last-move-border: rgba(240, 201, 110, 0.68);
+  --sq-selected: rgba(184, 137, 58, 0.48);
+  --sq-last-move: rgba(31, 111, 84, 0.26);
+  --sq-last-move-border: rgba(31, 111, 84, 0.52);
 
-  --radius-sm: 4px;
-  --radius-md: 5px;
-  --radius-lg: 6px;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
 
   --font-sans: var(--ui-font-body);
   --font-mono: var(--ui-font-mono);
 }
 
+html,
+body {
+  background: #f4f1ea;
+  color: #1e242b;
+}
+
 .top-bar {
-  background: linear-gradient(180deg, #281d16 0%, #140f0c 100%);
-  border-bottom: 2px solid #8a6930;
-  box-shadow: inset 0 -1px 0 rgba(240, 201, 110, 0.25), 0 8px 24px rgba(0, 0, 0, 0.65);
+  background: #ffffff;
+  border-bottom: 1px solid rgba(30, 36, 43, 0.14);
+  box-shadow: 0 2px 12px rgba(30, 36, 43, 0.06);
+}
+
+.brand-icon {
+  background: #1f6f54;
+  color: #ffffff;
+  border: 1px solid #175943;
 }
 
 .brand-text,
@@ -53,8 +65,8 @@
 .modal-header,
 .game-over-title {
   font-family: var(--ui-font-display);
-  letter-spacing: 0.05em;
-  color: var(--ui-accent);
+  color: #1e242b;
+  letter-spacing: 0.02em;
 }
 
 .status-banner,
@@ -64,44 +76,75 @@
 .modal-sheet,
 .promotion-sheet,
 .stats-pill {
-  background: linear-gradient(180deg, #231a14 0%, #130e0b 100%);
-  border: 2px solid #8a6930;
-  border-radius: 5px;
-  box-shadow:
-    inset 0 0 0 1px rgba(240, 201, 110, 0.26),
-    0 12px 28px rgba(0, 0, 0, 0.62);
+  background: #ffffff;
+  color: #1e242b;
+  border: 1px solid rgba(30, 36, 43, 0.16);
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(30, 36, 43, 0.07);
+}
+
+.status-text,
+.player-name,
+.meta-value,
+.move-san {
+  color: #1e242b;
+}
+
+.stat-label,
+.meta-label,
+.move-num,
+.empty-history,
+.game-over-sub {
+  color: #52606d;
 }
 
 .board-frame {
-  background: #17110d;
-  border: 3px solid #9c7634;
-  border-radius: 6px;
-  box-shadow:
-    inset 0 0 0 1px rgba(246, 217, 140, 0.35),
-    0 18px 42px rgba(0, 0, 0, 0.78);
+  background: #e9e3d7;
+  border: 3px solid #1f6f54;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(30, 36, 43, 0.16);
 }
 
 .clock-box {
-  background: #0b0806;
-  border: 1px solid #8a6930;
-  border-radius: 4px;
-  color: var(--ui-text);
+  background: #f0ece3;
+  border: 1px solid rgba(30, 36, 43, 0.18);
+  color: #1e242b;
+  border-radius: 7px;
   font-family: var(--ui-font-mono);
 }
 
+.clock-box.active {
+  background: rgba(31, 111, 84, 0.14);
+  border-color: #1f6f54;
+  color: #124534;
+}
+
+.clock-box.low-time {
+  background: #fee2e2;
+  border-color: #c92a2a;
+  color: #991b1b;
+}
+
+.player-swatch.white {
+  background: #ffffff;
+  border-color: #adb5bd;
+}
+
+.player-swatch.black {
+  background: #232a31;
+  border-color: #232a31;
+}
+
 .primary-btn {
-  background: linear-gradient(180deg, #e7bc61 0%, #b5802b 100%);
-  border: 1px solid #f6d98c;
-  color: #1a1004;
-  font-family: var(--ui-font-display);
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  border-radius: 4px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  background: #1f6f54;
+  border: 1px solid #175943;
+  color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(31, 111, 84, 0.24);
 }
 
 .primary-btn:hover {
-  background: linear-gradient(180deg, #f6d27a 0%, #c99238 100%);
+  background: #175943;
 }
 
 .secondary-btn,
@@ -110,16 +153,29 @@
 .small-icon-btn,
 .seg-btn,
 .promo-option {
-  background: linear-gradient(180deg, #32251c 0%, #1a130e 100%);
-  border: 1px solid #8a6930;
-  color: var(--ui-text);
-  border-radius: 4px;
+  background: #f0ece3;
+  border: 1px solid rgba(30, 36, 43, 0.18);
+  color: #1e242b;
+  border-radius: 8px;
+}
+
+.secondary-btn:hover,
+.action-btn:hover,
+.icon-btn:hover,
+.small-icon-btn:hover,
+.promo-option:hover {
+  background: #e5dfd2;
+  border-color: #1f6f54;
+}
+
+.promo-option span {
+  color: #1e242b;
 }
 
 .seg-btn.active {
-  background: linear-gradient(180deg, #e7bc61 0%, #b5802b 100%);
-  color: #1a1004;
-  border-color: #f6d98c;
+  background: #1f6f54;
+  color: #ffffff;
+  border-color: #175943;
 }
 
 .mode-badge,
@@ -127,12 +183,24 @@
 .move-count-badge,
 .material-badge,
 .game-over-badge {
-  border: 1px solid #9c7634;
-  background: rgba(216, 166, 72, 0.16);
-  color: var(--ui-accent);
-  border-radius: 3px;
+  border: 1px solid rgba(184, 137, 58, 0.55);
+  background: rgba(184, 137, 58, 0.14);
+  color: #7c5619;
+  border-radius: 999px;
 }
 
 .move-row:hover {
-  background: rgba(216, 166, 72, 0.12);
+  background: #f4f1ea;
+}
+
+.square.legal-move::after {
+  background: rgba(31, 111, 84, 0.55);
+}
+
+.square.legal-capture::after {
+  border-color: rgba(31, 111, 84, 0.85);
+}
+
+.modal-backdrop {
+  background: rgba(30, 36, 43, 0.46);
 }
